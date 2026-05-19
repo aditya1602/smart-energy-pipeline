@@ -2,7 +2,6 @@
 
 A predictive data pipeline and interactive dashboard that fetches real-time weather APIs to forecast local solar energy yield in Koblenz, Germany. 
 
-**Live Demo:** [Insert your Streamlit URL here later]
 
 ## 🛠 Tech Stack
 * **Language:** Python
